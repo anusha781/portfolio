@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Portfolio</h2>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="projects.html" class="nav-link active">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="projects-hero">
+            <div class="container">
+                <h1 class="section-title">My Projects</h1>
+                <p class="section-subtitle">Explore my web development journey through these interactive projects</p>
+            </div>
+        </section>
+
+        <section class="projects">
+            <div class="container">
+                <div class="projects-carousel">
+                    <div class="carousel-container">
+                        <div class="carousel-slide active">
+                            <div class="project-card">
+                                <div class="project-image">
+                                    <div class="placeholder-image">Portfolio Website</div>
+                                </div>
+                                <div class="project-content">
+                                    <h3>Personal Portfolio</h3>
+                                    <p>A responsive multi-page portfolio website showcasing my web development skills and projects. Built with HTML, CSS, and JavaScript.</p>
+                                    <div class="project-buttons">
+                                        <a href="index.html" class="btn btn-primary">Live Demo</a>
+                                        <a href="https://github.com/yourusername/portfolio" class="btn btn-secondary" target="_blank">Source Code</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="carousel-slide">
+                            <div class="project-card">
+                                <div class="project-image">
+                                    <div class="placeholder-image">To-Do App</div>
+                                </div>
+                                <div class="project-content">
+                                    <h3>Interactive To-Do List</h3>
+                                    <p>A fully functional to-do list application with local storage persistence. Users can add, complete, and delete tasks with data saved locally.</p>
+                                    <div class="project-buttons">
+                                        <a href="todo.html" class="btn btn-primary">Live Demo</a>
+                                        <a href="https://github.com/yourusername/todo-app" class="btn btn-secondary" target="_blank">Source Code</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="carousel-slide">
+                            <div class="project-card">
+                                <div class="project-image">
+                                    <div class="placeholder-image">Product Store</div>
+                                </div>
+                                <div class="project-content">
+                                    <h3>Product Listing Page</h3>
+                                    <p>An interactive product catalog with filtering by category and sorting by price. Features responsive grid layout and smooth animations.</p>
+                                    <div class="project-buttons">
+                                        <a href="products.html" class="btn btn-primary">Live Demo</a>
+                                        <a href="https://github.com/yourusername/product-store" class="btn btn-secondary" target="_blank">Source Code</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-controls">
+                        <button class="carousel-btn prev" onclick="changeSlide(-1)">❮</button>
+                        <button class="carousel-btn next" onclick="changeSlide(1)">❯</button>
+                    </div>
+
+                    <div class="carousel-indicators">
+                        <span class="indicator active" onclick="currentSlide(1)"></span>
+                        <span class="indicator" onclick="currentSlide(2)"></span>
+                        <span class="indicator" onclick="currentSlide(3)"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Your Name. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
